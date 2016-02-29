@@ -1,3 +1,11 @@
+# 1.1 (Build: 2016022900)
+
+* Fix language issue
+* FontAwesome Upgraded version 4.5
+* Course Image in category view Resize Done
+* BacktoTop icon issue Done for all pages
+* Update with banner font color Settings
+
 # 1.0 (Build: 2016020100)
 
 ### Main Features
@@ -7,12 +15,3 @@
 * Main boxes
 * Editable Footer
 * Social Media Links
-
-# 1.1 (Build: 2016022900)
-
-* Fix language issue
-* FontAwesome Upgraded version 4.5
-* Course Image in category view Resize Done
-* BacktoTop icon issue Done for all pages
-* Update with banner font color Settings
-
