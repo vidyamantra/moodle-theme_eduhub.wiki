@@ -1,3 +1,7 @@
+# 1.2 (Build: 2016032800)
+
+* Fix Backtotop page issue.
+
 # 1.1 (Build: 2016022900)
 
 * Fix language issue
