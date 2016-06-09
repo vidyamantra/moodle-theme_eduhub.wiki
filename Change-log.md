@@ -1,3 +1,6 @@
+# 1.3 (Build: 2016060900)
+* Theme upgraded moodle 3.0 to moodl 3.1.
+
 # 1.2 (Build: 2016032800)
 
 * Fix Backtotop page issue.
