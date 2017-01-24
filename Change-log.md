@@ -1,3 +1,5 @@
+# 1.5 (Build: 2016121900)
+* Theme upgrade from moodle 3.1 to moodle 3.2.
 # 1.4 (Build: 2016090100)
 * Theme custom section support "Multi-language content filter" like (Marketing blocks,Custom Footer etc...).
 
